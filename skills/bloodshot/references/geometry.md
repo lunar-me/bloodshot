@@ -22,7 +22,7 @@ Start at the nearest view. Mark a known length, the outline, the support and the
 | Repeated or mirrored pieces | Store one `MeshId` and vary the transform per instance. For named parts, mirrored twins and scatter use [Assembly](../../../src/scene/assembly/rig.blood), `seal`, [Rig.install](../../../src/host/capture/shot_install.blood), then [Rig.expose](../../../src/scene/assembly/rig_expose.blood). |
 | Fur, branches, cloth, fracture, water | [Simulation index](simulation.md). Pick the model by what moves and what must stay attached. |
 
-For a circular edge of projected radius R pixels, the maximum chord error with n sides is `R × (1 − cos(π/n))`. Choose n at the closest approach. If only the highlight facets, inspect the normals first.
+For a circular edge of projected radius R pixels, the maximum chord error with n sides is `R × (1 − cos(π/n))`. Choose n at the closest approach. If only the highlight facets matter, inspect the normals first.
 
 ## Math, builders and hard-surface ops
 
